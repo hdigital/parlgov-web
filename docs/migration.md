@@ -10,7 +10,8 @@ is used for the migration. A mapping of the migrated tables and their new table
 names is provided in `migration-check.csv`.
 
 The main information is summarized in the tables `view_party`, `view_election`,
-and `view_cabinet`, which are included as database views.
+and `view_cabinet`, which are included as database views with fewer columns
+than in _ParlGov legacy_.
 
 Database tables now include a `data_*` or `docs_*` prefix to distinguish them
 from the database tables created by Django.
@@ -47,7 +48,8 @@ scripts for the calculation have not been migrated.
 
 **Cabinet parties** have been migrated from _ParlGov legacy_.
 
-Cabinet seats have not been included (see the preceding section).
+Cabinet seats and opposition parties are not included in `view_cabinet` (see the
+preceding section).
 
 _ParlGov legacy_ includes an experimental and incomplete recording of
 _confidence votes_ and _cabinet support parties_ that have not been migrated to

@@ -21,6 +21,7 @@ SELECT
   data_election.`date` AS `date`,
   data_code.short AS type,
   data_party.name_short AS party,
+  data_election.seats_total AS seats_total,
   data_election_result.*
 FROM
   data_election_result
@@ -40,7 +41,10 @@ CREATE VIEW view_cabinet AS
 SELECT
   data_country.name_short AS country,
   data_cabinet.start_date AS start_date,
+  data_cabinet.name AS cabinet,
+  data_cabinet.caretaker AS caretaker,
   data_party.name_short AS party,
+  data_cabinet.election_id AS election_id,
   data_cabinet_party.*
 FROM
   data_cabinet_party
