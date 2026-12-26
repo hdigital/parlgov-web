@@ -37,6 +37,9 @@ Django 5.2 and Python 3.13
   ([#103](https://github.com/hdigital/parlgov-web/pull/103))
 - Fix middleware order and secret keys in settings
   ([#101](https://github.com/hdigital/parlgov-web/pull/101))
+- Revise data views and add tests
+  ([#114](https://github.com/hdigital/parlgov-web/issues/114),
+   [#113](https://github.com/hdigital/parlgov-web/pull/113))
 - Minor revisions
 
 ## [v26.02] — 2026-02-28
