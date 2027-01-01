@@ -37,11 +37,11 @@
         "editorconfig.editorconfig",
         "foxundermoon.shell-format",
         "github.vscode-github-actions",
+        "meta.pyrefly",
         "mikestead.dotenv",
         "ms-python.black-formatter",
         "ms-python.python",
         "ms-python.debugpy",
-        "ms-python.vscode-pylance",
         "streetsidesoftware.code-spell-checker",
         "tamasfe.even-better-toml"
       ],

@@ -1,5 +1,6 @@
 {
   "editor.formatOnSave": true,
+  "editor.inlayHints.enabled": "offUnlessPressed",
   "emmet.includeLanguages": {
     "django-html": "html"
   },
@@ -22,6 +23,7 @@
   "git.confirmSync": false,
   "gitlens.plusFeatures.enabled": false,
   "gitlens.showWhatsNewAfterUpgrades": false,
+  "python.languageServer": "None",
   "python.testing.cwd": "${workspaceFolder}/app",
   "python.testing.pytestArgs": [
     "."

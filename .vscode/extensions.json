@@ -11,6 +11,7 @@
     "ecmel.vscode-html-css",
     "editorconfig.editorconfig",
     "foxundermoon.shell-format",
+    "meta.pyrefly",
     "mikestead.dotenv",
     "ms-python.python",
     "ms-python.debugpy",
