@@ -19,7 +19,7 @@ BASE_DIR = Path(__file__).resolve(strict=True).parent.parent
 
 # Environment variables
 
-# see ".env.example" for project documentation of environment variables
+# see '.env.example' for project documentation of environment variables
 # set environment variables in production (e.g. Docker build, Heroku config)
 
 env = environ.Env()
@@ -48,7 +48,7 @@ ENV_DATABASES = env.db_url(
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = ENV_DEBUG
 
-# https://docs.djangoproject.com/en/stable/ref/settings/#std:setting-SECRET_KEY
+# https://docs.djangoproject.com/en/stable/ref/settings/#secret-key
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = ENV_SECRET_KEY
 
@@ -104,7 +104,7 @@ MIDDLEWARE = [
 ]
 
 
-# Url import path // moved into apps folder
+# URL import path // moved into apps folder
 # https://docs.djangoproject.com/en/stable/ref/settings/#root-urlconf
 
 ROOT_URLCONF = "apps.urls"
@@ -180,10 +180,10 @@ USE_TZ = True
 
 STATIC_URL = "/static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
-# WhiteNoise to serve static files in production (use collectstatic on deploy)
+# WhiteNoise to serve static files in production (use 'collectstatic' on deploy)
 # http://whitenoise.evans.io/en/stable/django.html
 STATIC_ROOT = BASE_DIR / "staticfiles"
-# setting below needs collectstatic and may break testing — see also
+# setting below needs 'collectstatic' and may break testing — see also
 # http://whitenoise.evans.io/en/stable/django.html#storage-troubleshoot
 STORAGES = {
     "default": {

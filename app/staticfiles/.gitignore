@@ -1,4 +1,4 @@
-# Folder for static files from Django `collectstatic`
+# Folder for static files from Django 'collectstatic'
 # Ignore content folder in Git with this '.gitignore'
 
 # Ignore everything in this directory

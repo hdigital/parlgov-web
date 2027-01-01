@@ -105,7 +105,7 @@ class ElectionResult(BaseModel):
         validators=[MaxValueValidator(1000)],
         help_text=(
             "enter '0' if the party won no seats -- "
-            "leave empty for alliances were seats are coded for members"
+            "leave empty for alliances where seats are coded for members"
         ),
     )
     vote_share = models.DecimalField(
@@ -117,7 +117,7 @@ class ElectionResult(BaseModel):
             MinValueValidator(Decimal(0)),
             MaxValueValidator(Decimal(100)),
         ],
-        help_text=("official vote share -- max. two  decimal places"),
+        help_text=("official vote share -- max. two decimal places"),
     )
     votes = models.PositiveIntegerField(null=True, blank=True)
     data_source = models.CharField(
@@ -136,7 +136,7 @@ class ElectionResult(BaseModel):
             return float(self.seats) / float(self.election.seats_total) * 100.0
 
     def clean(self):
-        """Validate data on safe."""
+        """Validate data on save."""
         validation.check_election_party_countries(self)
         if self.alliance:
             validation.check_alliance_no_self_reference(self)

@@ -1,4 +1,4 @@
-"""Create custom django-admin command for './manage.py'.
+"""Create custom 'django-admin' command for './manage.py'.
 
 Create codebook in Markdown format.
 """

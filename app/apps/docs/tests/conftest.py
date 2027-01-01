@@ -1,4 +1,4 @@
-"""Fixtures for tests in 'cabinets' app."""
+"""Fixtures for tests in 'docs' app."""
 
 import pytest
 

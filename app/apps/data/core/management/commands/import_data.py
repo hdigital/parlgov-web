@@ -1,4 +1,4 @@
-"""Define run script (django-extensions) to import ParlGov data.
+"""Create custom 'django-admin' command for './manage.py'.
 
 Import ParlGov data into Django models using 'django-import-export'.
 

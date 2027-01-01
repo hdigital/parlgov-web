@@ -81,4 +81,4 @@ not needed in a new version of ParlGov.
 
 ---
 
-![graph-models](./assets/parlgov-web_2015.png)
+![ParlGov web 2015](./assets/parlgov-web_2015.png)

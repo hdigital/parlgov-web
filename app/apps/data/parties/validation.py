@@ -1,6 +1,6 @@
 """Validation functions for party data.
 
-See tests for examples of individual checks inclusion criteria.
+See tests for examples of individual checks of inclusion criteria.
 """
 
 from decimal import Decimal
@@ -15,7 +15,7 @@ SEATS_MIN = 2
 
 
 def check_alliance(party, alliances_min=ALLIANCES_MIN) -> bool:
-    """Check if party is an alliances in the minimum number of elections."""
+    """Check if party is an alliance in the minimum number of elections."""
     alliances = ElectionResult.objects.filter(alliance__party=party)
     return alliances.count() >= alliances_min
 

@@ -8,7 +8,7 @@ paths:
   /api/v1/cabinet-parties/:
     get:
       operationId: cabinet_parties_list
-      description: Rest API view for CabinetParty model.
+      description: REST API view for CabinetParty model.
       parameters:
       - name: page
         required: false
@@ -38,7 +38,7 @@ paths:
   /api/v1/cabinet-parties/{id}/:
     get:
       operationId: cabinet_parties_retrieve
-      description: Rest API view for CabinetParty model.
+      description: REST API view for CabinetParty model.
       parameters:
       - in: path
         name: id
@@ -62,7 +62,7 @@ paths:
   /api/v1/cabinets/:
     get:
       operationId: cabinets_list
-      description: Rest API view for Cabinet model.
+      description: REST API view for Cabinet model.
       parameters:
       - name: page
         required: false
@@ -92,7 +92,7 @@ paths:
   /api/v1/cabinets/{id}/:
     get:
       operationId: cabinets_retrieve
-      description: Rest API view for Cabinet model.
+      description: REST API view for Cabinet model.
       parameters:
       - in: path
         name: id
@@ -116,7 +116,7 @@ paths:
   /api/v1/codes/:
     get:
       operationId: codes_list
-      description: Rest API view for Code model.
+      description: REST API view for Code model.
       parameters:
       - name: page
         required: false
@@ -146,7 +146,7 @@ paths:
   /api/v1/codes/{id}/:
     get:
       operationId: codes_retrieve
-      description: Rest API view for Code model.
+      description: REST API view for Code model.
       parameters:
       - in: path
         name: id
@@ -170,7 +170,7 @@ paths:
   /api/v1/countries/:
     get:
       operationId: countries_list
-      description: Rest API view for Country model.
+      description: REST API view for Country model.
       parameters:
       - name: page
         required: false
@@ -200,7 +200,7 @@ paths:
   /api/v1/countries/{id}/:
     get:
       operationId: countries_retrieve
-      description: Rest API view for Country model.
+      description: REST API view for Country model.
       parameters:
       - in: path
         name: id
@@ -224,7 +224,7 @@ paths:
   /api/v1/election-results/:
     get:
       operationId: election_results_list
-      description: Rest API view for ElectionResult model.
+      description: REST API view for ElectionResult model.
       parameters:
       - name: page
         required: false
@@ -254,7 +254,7 @@ paths:
   /api/v1/election-results/{id}/:
     get:
       operationId: election_results_retrieve
-      description: Rest API view for ElectionResult model.
+      description: REST API view for ElectionResult model.
       parameters:
       - in: path
         name: id
@@ -278,7 +278,7 @@ paths:
   /api/v1/elections/:
     get:
       operationId: elections_list
-      description: Rest API view for Election model.
+      description: REST API view for Election model.
       parameters:
       - name: page
         required: false
@@ -308,7 +308,7 @@ paths:
   /api/v1/elections/{id}/:
     get:
       operationId: elections_retrieve
-      description: Rest API view for Election model.
+      description: REST API view for Election model.
       parameters:
       - in: path
         name: id
@@ -332,7 +332,7 @@ paths:
   /api/v1/parties/:
     get:
       operationId: parties_list
-      description: Rest API view for Party model.
+      description: REST API view for Party model.
       parameters:
       - name: page
         required: false
@@ -362,7 +362,7 @@ paths:
   /api/v1/parties/{id}/:
     get:
       operationId: parties_retrieve
-      description: Rest API view for Party model.
+      description: REST API view for Party model.
       parameters:
       - in: path
         name: id
@@ -386,7 +386,7 @@ paths:
   /api/v1/party-changes/:
     get:
       operationId: party_changes_list
-      description: Rest API view for PartyChange model.
+      description: REST API view for PartyChange model.
       parameters:
       - name: page
         required: false
@@ -416,7 +416,7 @@ paths:
   /api/v1/party-changes/{id}/:
     get:
       operationId: party_changes_retrieve
-      description: Rest API view for PartyChange model.
+      description: REST API view for PartyChange model.
       parameters:
       - in: path
         name: id
@@ -440,7 +440,7 @@ paths:
   /api/v1/party-name-changes/:
     get:
       operationId: party_name_changes_list
-      description: Rest API view for PartyNameChange model.
+      description: REST API view for PartyNameChange model.
       parameters:
       - name: page
         required: false
@@ -470,7 +470,7 @@ paths:
   /api/v1/party-name-changes/{id}/:
     get:
       operationId: party_name_changes_retrieve
-      description: Rest API view for PartyNameChange model.
+      description: REST API view for PartyNameChange model.
       parameters:
       - in: path
         name: id
@@ -495,7 +495,7 @@ components:
   schemas:
     Cabinet:
       type: object
-      description: Rest API serializer for Cabinet model.
+      description: REST API serializer for Cabinet model.
       properties:
         id:
           type: integer
@@ -554,7 +554,7 @@ components:
       - updated_at
     CabinetParty:
       type: object
-      description: Rest API serializer for CabinetParty model.
+      description: REST API serializer for CabinetParty model.
       properties:
         id:
           type: integer
@@ -602,7 +602,7 @@ components:
       - updated_at
     Code:
       type: object
-      description: Rest API serializer for Code model.
+      description: REST API serializer for Code model.
       properties:
         id:
           type: integer
@@ -653,7 +653,7 @@ components:
       - updated_at
     Country:
       type: object
-      description: Rest API serializer for Country model.
+      description: REST API serializer for Country model.
       properties:
         id:
           type: integer
@@ -706,7 +706,7 @@ components:
       - updated_at
     Election:
       type: object
-      description: Rest API serializer for Election model.
+      description: REST API serializer for Election model.
       properties:
         id:
           type: integer
@@ -783,7 +783,7 @@ components:
       - updated_at
     ElectionResult:
       type: object
-      description: Rest API serializer for ElectionResult model.
+      description: REST API serializer for ElectionResult model.
       properties:
         id:
           type: integer
@@ -805,13 +805,13 @@ components:
           minimum: 0
           nullable: true
           description: enter '0' if the party won no seats -- leave empty for alliances
-            were seats are coded for members
+            where seats are coded for members
         vote_share:
           type: string
           format: decimal
           pattern: ^-?\d{0,3}(?:\.\d{0,2})?$
           nullable: true
-          description: official vote share -- max. two  decimal places
+          description: official vote share -- max. two decimal places
         votes:
           type: integer
           maximum: 9223372036854775807
@@ -1056,7 +1056,7 @@ components:
             $ref: '#/components/schemas/PartyNameChange'
     Party:
       type: object
-      description: Rest API serializer for Party model.
+      description: REST API serializer for Party model.
       properties:
         id:
           type: integer
@@ -1130,7 +1130,7 @@ components:
       - updated_at
     PartyChange:
       type: object
-      description: Rest API serializer for PartyChange model.
+      description: REST API serializer for PartyChange model.
       properties:
         id:
           type: integer
@@ -1179,7 +1179,7 @@ components:
       - updated_at
     PartyNameChange:
       type: object
-      description: Rest API serializer for PartyNameChange model.
+      description: REST API serializer for PartyNameChange model.
       properties:
         id:
           type: integer

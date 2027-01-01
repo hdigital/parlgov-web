@@ -1,7 +1,7 @@
 # Pull base image
 FROM python:3.13-slim-trixie
 
-# Set environment variables -- see also `app/config/.env.example`
+# Set environment variables -- see also 'app/config/.env.example'
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
   PYTHONDONTWRITEBYTECODE=1 \
   PYTHONUNBUFFERED=1

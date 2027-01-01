@@ -555,7 +555,8 @@ legacy</em> and are presented on <em>ParlGov web</em>
 is used for the migration. A mapping of the migrated tables and their new table
 names is provided in <code>migration-check.csv</code>.</p>
 <p>The main information is summarized in the tables <code>view_party</code>, <code>view_election</code>,
-and <code>view_cabinet</code>, which are included as database views.</p>
+and <code>view_cabinet</code>, which are included as database views with different columns
+than in <em>ParlGov legacy</em>.</p>
 <p>Database tables now include a <code>data_*</code> or <code>docs_*</code> prefix to distinguish them
 from the database tables created by Django.</p>
 <p>All tables include a <code>created_at</code> and an <code>updated_at</code> column. The values are set
@@ -579,7 +580,8 @@ cabinet parties based on <code>viewcalc_parliament_composition</code>. The data 
 scripts for the calculation have not been migrated.</p>
 <h2 id="cabinets">Cabinets</h2>
 <p><strong>Cabinet parties</strong> have been migrated from <em>ParlGov legacy</em>.</p>
-<p>Cabinet seats have not been included (see the preceding section).</p>
+<p>Cabinet seats and opposition parties are not included in <code>view_cabinet</code> (see the
+preceding section).</p>
 <p><em>ParlGov legacy</em> includes an experimental and incomplete recording of
 <em>confidence votes</em> and <em>cabinet support parties</em> that have not been migrated to
 <em>ParlGov web</em>.</p>
@@ -601,7 +603,7 @@ names from other datasets in database tables with the prefix <code>external_*</c
 <p>These tables were not updated for recent versions of <em>ParlGov legacy</em> and are
 not needed in a new version of ParlGov.</p>
 <hr />
-<p><img alt="graph-models" src="../assets/parlgov-web_2015.png" /></p>
+<p><img alt="ParlGov web 2015" src="../assets/parlgov-web_2015.png" /></p>
 
 
 

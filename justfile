@@ -4,7 +4,7 @@ default:
 
 alias pf := git-push-force
 
-## Recipes 'just' — https://just.systems/man/en/chapter_20.html
+## Recipes 'just' — https://just.systems/man/en/
 
 # create Codespace development environment
 codespace-dev: codespace-init
@@ -91,13 +91,13 @@ run-scripts:
     sleep 3
   done
 
-# run Django and MKDocs server
+# run Django and MkDocs server
 serve:
   mkdocs serve --dev-addr localhost:8888 &
   cd app && python manage.py runserver &
   @sleep 3
   @echo "\n\n📝 · Django server running at http://localhost:8000"
-  @echo "📝 · MKDocs server running at http://localhost:8888"
+  @echo "📝 · MkDocs server running at http://localhost:8888"
   @echo "\n📝 · just serve-quit  # Quit server (background processes)\n\n"
 
 # quit running servers
@@ -114,7 +114,7 @@ test:
 update-all: venv pip-update
   bash scripts/update-packages.sh
   cd app && pytest --quiet
-  @echo "\nGit commit message: Update all dependencies'\n"
+  @echo "\nGit commit message: 'Update all dependencies'\n"
 
 # recreate Python environment
 venv:

@@ -7,7 +7,7 @@ some development tasks.
 
 ## Commands · 🏃🏼
 
-Use [just](https://just.systems/man/en/chapter_20.html#quick-start) command
+Use [just](https://just.systems/man/en/quick-start.html) command
 runner for local development and in codespace.
 
 List commands with
@@ -25,7 +25,7 @@ Run tests and check test coverage with
 pytest --cov
 ```
 
-Tests are run randomly with
+Tests are run in random order with
 [pytest-randomly](https://github.com/pytest-dev/pytest-randomly). This can be
 turned off with
 
@@ -52,8 +52,8 @@ below).
 ### Normalization · ✔️
 
 The database created with the Django models is _normalized_ except for the
-`election` attribute of the `Cabinet` model. An _election_ is added or updated
-to a _cabinet_ on save. A later change to the _election_ that changes the
+`election` attribute of the `Cabinet` model. An _election_ is added to or
+updated for a _cabinet_ on save. A later change to the _election_ that changes the
 previous election for the _cabinet_ is not updated for the _cabinet_
 automatically.
 

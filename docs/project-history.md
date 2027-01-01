@@ -37,7 +37,7 @@ enhancements.
 
 In 2021, our web hosting provider, Webfaction, was closed, and _ParlGov legacy_
 was no longer publicly accessible. The main information about the project, news,
-and data were now provided with a static site at _parlgov.org_. At the time, I
+and data were then provided with a static site at _parlgov.org_. At the time, I
 created a Docker configuration that allows running the legacy version locally,
 and that has been used to create stable releases. Internally, we used web
 hosting at PythonAnywhere to run the legacy app and to update the data. The website
@@ -76,7 +76,7 @@ Fifth, _no tests_ are included in the code base, so modifying and updating the
 app is risky and potentially error-prone.
 
 Sixth, _frontend technologies_ have evolved over the last decade. None of these
-tools, Bootstrap as an exception, is used in the app.
+tools, with Bootstrap as an exception, is used in the app.
 
 Still, I firmly believe that the models have stood the test of time. A few
 minor adjustments would be worthwhile, and many removals are needed. I am

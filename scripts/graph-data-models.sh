@@ -3,7 +3,7 @@
 # Exit on error and check run from project root
 set -e && cd scripts/../
 
-# Notes: This script requires 'uv' and 'Graphviz' to be installed.
+# Notes: This script requires 'uv' and Graphviz to be installed.
 #        The script is used in local development and not in production or CI/CD.
 
 printf "\n\n📋 · Graph data models\n\n"
