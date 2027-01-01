@@ -42,6 +42,8 @@ Django 5.2 and Python 3.13
    [#113](https://github.com/hdigital/parlgov-web/pull/113))
 - Fix rounding of vote shares
   ([#117](https://github.com/hdigital/parlgov-web/pull/117))
+- Fix typos and harmonize quoting of terms
+  ([#118](https://github.com/hdigital/parlgov-web/pull/118))
 - Minor revisions
 
 ## [v26.02] — 2026-02-28
