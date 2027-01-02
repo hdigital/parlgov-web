@@ -40,6 +40,8 @@ Django 5.2 and Python 3.13
 - Fix missing columns in data views
   ([#114](https://github.com/hdigital/parlgov-web/issues/114),
    [#113](https://github.com/hdigital/parlgov-web/pull/113))
+- Fix rounding of vote shares
+  ([#117](https://github.com/hdigital/parlgov-web/pull/117))
 - Minor revisions
 
 ## [v26.02] — 2026-02-28

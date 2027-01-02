@@ -1,4 +1,4 @@
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 
 from django.core.validators import MaxValueValidator, MinValueValidator
 from django.db import models
@@ -145,7 +145,7 @@ class ElectionResult(BaseModel):
         return super().clean()
 
     def save(self, *args, **kwargs):
-        """Ensure vote_share is properly rounded to field's decimal_places."""
+        """Round 'vote_share' half up to match shares calculated from votes."""
         if self.vote_share is not None:
             if not isinstance(self.vote_share, Decimal):
                 self.vote_share = Decimal(str(self.vote_share))
@@ -153,7 +153,9 @@ class ElectionResult(BaseModel):
             field = self._meta.get_field("vote_share")
             quantize_pattern = Decimal("0." + "0" * field.decimal_places)
 
-            self.vote_share = self.vote_share.quantize(quantize_pattern)
+            self.vote_share = self.vote_share.quantize(
+                quantize_pattern, rounding=ROUND_HALF_UP
+            )
         super().save(*args, **kwargs)
 
     def get_absolute_url(self):

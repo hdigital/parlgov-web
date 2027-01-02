@@ -80,6 +80,8 @@ def test_seat_share_no_seats(db, election_result):
         [0.014, "0.01"],
         [0.015, "0.02"],
         [0.016, "0.02"],
+        [0.025, "0.03"],
+        [10.705, "10.71"],
     ],
 )
 def test_vote_share_decimal(db, election_result, value, value_decimal):
