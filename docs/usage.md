@@ -5,7 +5,7 @@ Python and Django versions are specified in `pyproject.toml` and documented in
 
 ## Run · 🚀
 
-Use codespace, locally, or with Docker.
+Run in codespace, locally, or with Docker.
 
 Start server in **codespace** and open website in the PORTS tab.
 
@@ -111,7 +111,7 @@ Other validations include:
     - PM for one party specified
     - previous election included
 
-Other scripts data checks:
+Other data check scripts:
 
 - `update_cabinet_election` — check and update election variable in all cabinets
 - `get_elections_no_seats_party` — show elections with missing coding of first loser

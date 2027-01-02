@@ -42,6 +42,8 @@ Django 5.2 and Python 3.13
    [#113](https://github.com/hdigital/parlgov-web/pull/113))
 - Fix rounding of vote shares
   ([#117](https://github.com/hdigital/parlgov-web/pull/117))
+- Fix typos and harmonize quoting of terms
+  ([#118](https://github.com/hdigital/parlgov-web/pull/118))
 - Minor revisions
 
 ## [v26.02] — 2026-02-28
@@ -81,7 +83,7 @@ Django 5.2 and Python 3.13
   ([#30](https://github.com/hdigital/parlgov-web/pull/30))
 - Refine database migration scripts
   ([#61](https://github.com/hdigital/parlgov-web/pull/61))
-- Harmonize status messages scripts
+- Harmonize status messages in scripts
   ([#64](https://github.com/hdigital/parlgov-web/pull/64))
 - Refactor 'factories' imports
   ([#23](https://github.com/hdigital/parlgov-web/pull/23))
@@ -97,7 +99,7 @@ Django 5.2 and Python 3.13
 
 - Fix spelling errors with 'typos'
   ([#60](https://github.com/hdigital/parlgov-web/pull/60))
-- Fix csv import error in migration script
+- Fix CSV import error in migration script
   ([#67](https://github.com/hdigital/parlgov-web/pull/67))
 - Minor revisions
 

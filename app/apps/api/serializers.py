@@ -9,7 +9,7 @@ from ..data.parties.models import Party, PartyChange, PartyNameChange
 
 
 class CountrySerializer(serializers.ModelSerializer):
-    """Rest API serializer for Country model."""
+    """REST API serializer for Country model."""
 
     class Meta:
         model = Country
@@ -17,7 +17,7 @@ class CountrySerializer(serializers.ModelSerializer):
 
 
 class PartySerializer(serializers.ModelSerializer):
-    """Rest API serializer for Party model."""
+    """REST API serializer for Party model."""
 
     class Meta:
         model = Party
@@ -25,7 +25,7 @@ class PartySerializer(serializers.ModelSerializer):
 
 
 class PartyChangeSerializer(serializers.ModelSerializer):
-    """Rest API serializer for PartyChange model."""
+    """REST API serializer for PartyChange model."""
 
     class Meta:
         model = PartyChange
@@ -33,7 +33,7 @@ class PartyChangeSerializer(serializers.ModelSerializer):
 
 
 class PartyNameChangeSerializer(serializers.ModelSerializer):
-    """Rest API serializer for PartyNameChange model."""
+    """REST API serializer for PartyNameChange model."""
 
     class Meta:
         model = PartyNameChange
@@ -41,7 +41,7 @@ class PartyNameChangeSerializer(serializers.ModelSerializer):
 
 
 class ElectionSerializer(serializers.ModelSerializer):
-    """Rest API serializer for Election model."""
+    """REST API serializer for Election model."""
 
     class Meta:
         model = Election
@@ -49,7 +49,7 @@ class ElectionSerializer(serializers.ModelSerializer):
 
 
 class ElectionResultSerializer(serializers.ModelSerializer):
-    """Rest API serializer for ElectionResult model."""
+    """REST API serializer for ElectionResult model."""
 
     class Meta:
         model = ElectionResult
@@ -57,7 +57,7 @@ class ElectionResultSerializer(serializers.ModelSerializer):
 
 
 class CabinetSerializer(serializers.ModelSerializer):
-    """Rest API serializer for Cabinet model."""
+    """REST API serializer for Cabinet model."""
 
     class Meta:
         model = Cabinet
@@ -65,7 +65,7 @@ class CabinetSerializer(serializers.ModelSerializer):
 
 
 class CabinetPartySerializer(serializers.ModelSerializer):
-    """Rest API serializer for CabinetParty model."""
+    """REST API serializer for CabinetParty model."""
 
     class Meta:
         model = CabinetParty
@@ -73,7 +73,7 @@ class CabinetPartySerializer(serializers.ModelSerializer):
 
 
 class CodeSerializer(serializers.ModelSerializer):
-    """Rest API serializer for Code model."""
+    """REST API serializer for Code model."""
 
     class Meta:
         model = Code

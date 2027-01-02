@@ -664,7 +664,7 @@ documentation of environment variables in <code>.env.example</code>.
 <a href="https://docs.astral.sh/uv/pip/">uv</a> is used as a <em>venv/pip</em> replacement for
 some development tasks.</p>
 <h2 id="commands">Commands · 🏃🏼</h2>
-<p>Use <a href="https://just.systems/man/en/chapter_20.html#quick-start">just</a> command
+<p>Use <a href="https://just.systems/man/en/quick-start.html">just</a> command
 runner for local development and in codespace.</p>
 <p>List commands with</p>
 <pre><code class="language-sh">just
@@ -674,7 +674,7 @@ runner for local development and in codespace.</p>
 <pre><code class="language-sh"># (.venv) ./app
 pytest --cov
 </code></pre>
-<p>Tests are run randomly with
+<p>Tests are run in random order with
 <a href="https://github.com/pytest-dev/pytest-randomly">pytest-randomly</a>. This can be
 turned off with</p>
 <pre><code class="language-sh"># (.venv) ./app
@@ -693,8 +693,8 @@ pytest --cov --randomly-dont-reorganize
 below).</p>
 <h3 id="normalization">Normalization · ✔️</h3>
 <p>The database created with the Django models is <em>normalized</em> except for the
-<code>election</code> attribute of the <code>Cabinet</code> model. An <em>election</em> is added or updated
-to a <em>cabinet</em> on save. A later change to the <em>election</em> that changes the
+<code>election</code> attribute of the <code>Cabinet</code> model. An <em>election</em> is added to or
+updated for a <em>cabinet</em> on save. A later change to the <em>election</em> that changes the
 previous election for the <em>cabinet</em> is not updated for the <em>cabinet</em>
 automatically.</p>
 <p>All cabinets' elections can be checked and updated with</p>

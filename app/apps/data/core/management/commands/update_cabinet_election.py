@@ -1,9 +1,9 @@
-"""Create custom django-admin command for './manage.py'.
+"""Create custom 'django-admin' command for './manage.py'.
 
 Update cabinet election for all cabinets.
 
 A Cabinet's election is added and updated on save for a 'Cabinet' object.
-An election may be removed or it's date may be changed. Such a change to
+An election may be removed or its date may be changed. Such a change to
 an 'Election' object is not automatically updated in 'Cabinet' objects.
 """
 

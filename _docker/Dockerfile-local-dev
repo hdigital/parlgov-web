@@ -6,7 +6,7 @@ RUN apt-get update && \
   apt-get install -y sqlite3 libsqlite3-dev && \
   rm -rf /var/lib/apt/lists/*
 
-# Set environment variables -- see also `app/config/.env.example`
+# Set environment variables -- see also 'app/config/.env.example'
 ENV PYTHONDONTWRITEBYTECODE=1 \
   PYTHONUNBUFFERED=1
 

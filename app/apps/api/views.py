@@ -1,4 +1,4 @@
-"""Serializers and views for API endpoints."""
+"""Views for API endpoints."""
 
 from rest_framework import viewsets
 
@@ -10,7 +10,7 @@ from . import serializers
 
 
 class CountryViewSet(viewsets.ModelViewSet):
-    """Rest API view for Country model."""
+    """REST API view for Country model."""
 
     queryset = Country.objects.all()
     serializer_class = serializers.CountrySerializer
@@ -22,7 +22,7 @@ class CountryViewSet(viewsets.ModelViewSet):
 
 
 class PartyViewSet(viewsets.ModelViewSet):
-    """Rest API view for Party model."""
+    """REST API view for Party model."""
 
     queryset = Party.objects.all()
     serializer_class = serializers.PartySerializer
@@ -37,7 +37,7 @@ class PartyViewSet(viewsets.ModelViewSet):
 
 
 class PartyChangeViewSet(viewsets.ModelViewSet):
-    """Rest API view for PartyChange model."""
+    """REST API view for PartyChange model."""
 
     queryset = PartyChange.objects.all()
     serializer_class = serializers.PartyChangeSerializer
@@ -53,7 +53,7 @@ class PartyChangeViewSet(viewsets.ModelViewSet):
 
 
 class PartyNameChangeViewSet(viewsets.ModelViewSet):
-    """Rest API view for PartyNameChange model."""
+    """REST API view for PartyNameChange model."""
 
     queryset = PartyNameChange.objects.all()
     serializer_class = serializers.PartyNameChangeSerializer
@@ -72,7 +72,7 @@ class PartyNameChangeViewSet(viewsets.ModelViewSet):
 
 
 class ElectionViewSet(viewsets.ModelViewSet):
-    """Rest API view for Election model."""
+    """REST API view for Election model."""
 
     queryset = Election.objects.all()
     serializer_class = serializers.ElectionSerializer
@@ -85,7 +85,7 @@ class ElectionViewSet(viewsets.ModelViewSet):
 
 
 class ElectionResultViewSet(viewsets.ModelViewSet):
-    """Rest API view for ElectionResult model."""
+    """REST API view for ElectionResult model."""
 
     queryset = ElectionResult.objects.all()
     serializer_class = serializers.ElectionResultSerializer
@@ -101,7 +101,7 @@ class ElectionResultViewSet(viewsets.ModelViewSet):
 
 
 class CabinetViewSet(viewsets.ModelViewSet):
-    """Rest API view for Cabinet model."""
+    """REST API view for Cabinet model."""
 
     queryset = Cabinet.objects.all()
     serializer_class = serializers.CabinetSerializer
@@ -115,7 +115,7 @@ class CabinetViewSet(viewsets.ModelViewSet):
 
 
 class CabinetPartyViewSet(viewsets.ModelViewSet):
-    """Rest API view for CabinetParty model."""
+    """REST API view for CabinetParty model."""
 
     queryset = CabinetParty.objects.all()
     serializer_class = serializers.CabinetPartySerializer
@@ -132,7 +132,7 @@ class CabinetPartyViewSet(viewsets.ModelViewSet):
 
 
 class CodeViewSet(viewsets.ModelViewSet):
-    """Rest API view for Code model."""
+    """REST API view for Code model."""
 
     queryset = Code.objects.all()
     serializer_class = serializers.CodeSerializer

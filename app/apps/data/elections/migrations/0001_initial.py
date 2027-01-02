@@ -124,7 +124,7 @@ class Migration(migrations.Migration):
                     models.PositiveIntegerField(
                         blank=True,
                         db_index=True,
-                        help_text="enter '0' if the party won no seats -- leave empty for alliances were seats are coded for members",
+                        help_text="enter '0' if the party won no seats -- leave empty for alliances where seats are coded for members",
                         null=True,
                         validators=[django.core.validators.MaxValueValidator(1000)],
                     ),
@@ -134,7 +134,7 @@ class Migration(migrations.Migration):
                     models.DecimalField(
                         blank=True,
                         decimal_places=2,
-                        help_text="official vote share -- max. two  decimal places",
+                        help_text="official vote share -- max. two decimal places",
                         max_digits=5,
                         null=True,
                         validators=[

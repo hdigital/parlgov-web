@@ -3,13 +3,13 @@
 # Exit on error and check run from project root
 set -e && cd scripts/../
 
-printf "\n\n📙 · Create Markdown and pdf codebook\n\n"
+printf "\n\n📙 · Create Markdown and PDF codebook\n\n"
 
 # Create codebook markdown file with Django manage.py command
 cd app
 python manage.py create_codebook >../docs/assets/parlgov-codebook.md
 
-# Format codebook markdown file and render pdf
+# Format codebook markdown file and render PDF
 cd ../docs/assets
 prettier -w parlgov-codebook.md
 

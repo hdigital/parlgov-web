@@ -15,7 +15,7 @@ def check_election_includes_result(election) -> None:
 
 
 def check_election_party_countries(election_result) -> None:
-    """Validate country election and party are equal."""
+    """Validate countries of election and party are equal."""
     if election_result.election.country != election_result.party.country:
         message = "election and party countries are not equal"
         raise ValidationError(message, code="invalid")
@@ -65,7 +65,7 @@ def check_one_percent_vote_share(election) -> None:
 
 
 def check_seats_sum(election) -> None:
-    """Validate election seats sum and seats_total.
+    """Validate election seats sum and 'seats_total'.
 
     Validation is not used in model save to allow adding election results. It
     is included in 'python manage.py validate_data'
@@ -79,7 +79,7 @@ def check_seats_sum(election) -> None:
 
 
 def check_vote_share_sum(election) -> None:
-    """Validate election vote_share sum.
+    """Validate election 'vote_share' sum.
 
     Validation is not used in model save to allow adding election results. It
     is included in 'python manage.py validate_data'

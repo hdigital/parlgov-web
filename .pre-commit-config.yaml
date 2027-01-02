@@ -1,8 +1,8 @@
 # See https://pre-commit.com for more information
 # See https://pre-commit.com/hooks.html for more hooks
 #
-# update versions with: `pre-commit autoupdate`
-# run without commit: `pre-commit run --all-files`
+# update versions with: 'pre-commit autoupdate'
+# run without commit: 'pre-commit run --all-files'
 repos:
   - repo: https://github.com/rtts/djhtml
     rev: 3.0.11

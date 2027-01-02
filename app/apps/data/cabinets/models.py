@@ -46,7 +46,7 @@ class Cabinet(BaseModel):
         return Election.get_by_date(self.country, self.start_date)
 
     def get_absolute_url(self):
-        """Get url for cabinet object)."""
+        """Get url for cabinet object."""
         url_parameters = {"country": self.country.slug, "cabinet_date": self.start_date}
         return reverse("cabinets:detail", kwargs=url_parameters)
 
@@ -109,7 +109,7 @@ class CabinetParty(BaseModel):
     )
 
     def clean(self):
-        """Validation methods data before save."""
+        """Validate data before save."""
         validation.check_cabinet_party_countries(self)
         validation.check_cabinet_party_no_second_pm(self)
 

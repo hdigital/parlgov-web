@@ -1,4 +1,4 @@
-"""Create custom django-admin command for './manage.py'.
+"""Create custom 'django-admin' command for './manage.py'.
 
 Run data validation checks.
 """
@@ -40,13 +40,13 @@ def validate_all_model_objects() -> None:
                 print(object, e)
 
 
-def validate_parties() -> None:  # noqa D103
+def validate_parties() -> None:
     print("\n\nValidating parties (extra checks) 🔦\n")
     for party in tqdm(Party.objects.all()):
         party_include_checks(party)
 
 
-def validate_elections() -> None:  # noqa D103
+def validate_elections() -> None:
     print("\n\nValidating elections (extra checks) 🔦\n")
     print("Note — Validation 'no-seats' only for recent elections (since 2010) 📅\n")
     for election in tqdm(Election.objects.all()):

@@ -17,7 +17,7 @@ and documented in the [changelog](./CHANGELOG.md).
   Data on Parties, Elections, and Cabinets.” Zenodo. — DOI:
   [10.5281/zenodo.14357360](https://doi.org/10.5281/zenodo.14357360)
 - Döring, Holger, and Philip Manow. 2024. “ParlGov 2024 Release.” Harvard
-  Dataverse. — DOI: [10.7910/dvn/2VZ5ZC](https://doi.org/10.7910/dvn/2vz5zc)
+  Dataverse. — DOI: [10.7910/dvn/2vz5zc](https://doi.org/10.7910/dvn/2vz5zc)
 
 ## Usage · 💡
 
@@ -39,4 +39,4 @@ python manage.py runserver
 
 ---
 
-![ParlGov web 2007–2024](./docs/assets/parlgov-web_2024.png)
+![ParlGov web 2024](./docs/assets/parlgov-web_2024.png)

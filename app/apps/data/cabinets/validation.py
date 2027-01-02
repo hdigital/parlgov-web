@@ -26,7 +26,7 @@ def check_cabinet_includes_pm(cabinet) -> None:
 
 
 def check_cabinet_party_countries(cabinet_party) -> None:
-    """Validate country cabinet and party are equal."""
+    """Validate countries of cabinet and party are equal."""
     if cabinet_party.cabinet.country != cabinet_party.party.country:
         message = "cabinet and party countries are not equal"
         raise ValidationError(message, code="invalid")

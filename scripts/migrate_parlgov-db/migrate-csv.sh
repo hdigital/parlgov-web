@@ -9,7 +9,7 @@ set -e
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
 
-printf "\n\n📋 · Import csv-data legacy database into Django project\n\n"
+printf "\n\n📋 · Import CSV data from legacy database into Django project\n\n"
 
 cd "$PROJECT_ROOT/app"
 
@@ -42,7 +42,7 @@ python manage.py validate_data
 # Create superuser
 python manage.py create_superuser
 
-printf "\n\n📝 · Check spelling documentation tables\n\n"
+printf "\n\n📝 · Check spelling of documentation tables\n\n"
 cd "$SCRIPT_DIR"
 uvx typos import-data-legacy/*__docs__*
 

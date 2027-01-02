@@ -21,7 +21,7 @@ python -m pre_commit run --all-files
 printf "\n\n🗄️ · Load data from fixture\n\n"
 python manage.py loaddata --exclude contenttypes --exclude auth.permission parlgov-fixture.json
 
-# Create views main data tables
+# Create views of main data tables
 python manage.py dbshell <apps/views_data/views-data.sql
 
 # Generate OpenAPI schema (install 'drf-spectacular' on demand)

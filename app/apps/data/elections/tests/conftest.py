@@ -15,7 +15,7 @@ def election():
 
 @pytest.fixture
 def election_ep():
-    """An European election object with default election values."""
+    """A European election object with default election values."""
     return ElectionFactory(type=CodeFactory(short="ep"))
 
 

@@ -5,7 +5,7 @@ set -e && cd scripts/../
 
 printf "\n\n📋 · Update pip and CSS/JS dependencies\n\n"
 
-# Ensure uv is available
+# Ensure 'uv' is available
 if ! command -v uv &>/dev/null; then
   printf "🚨 · 'uv' not found — installing with pip\n"
   python -m pip install --quiet uv
